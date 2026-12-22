@@ -4,7 +4,7 @@ FROM nginx:alpine
 COPY . /user/share/nginx/html/
 
 #Configure Nginx to listen on port 3000
-RUN sed -i 's/listen    80;/listen    3000;/' /etc/nginx/conf.d/defualt.conf
+RUN sed -i 's/listen    80;/listen    3000;/' /etc/nginx/conf.d/default.conf
 
 EXPOSE 3000
 
